@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fireworks Display</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body, html {
+            height:100%
+        }
+        canvas { 
+            position:absolute;
+            height:100%;
+            width:100%;
+            background-color: black;
+        }
+        .container { 
+            position:absolute;
+            height:100%;
+            width:100%;
+        }
+
+        .center {
+            margin: 0;
+            position: absolute;
+            top: 90%;
+            left: 50%;
+            -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+        }
+
+        #launch-button{
+            scale: 2;
+            background-color: white;
+            border: 1px solid white;
+            padding: 2px;
+            font-weight: bold;
+            transition-duration: 0.4s;
+        }
+        
+        #launch-button:hover {
+            background-color: red;
+            color: white;
+            text-decoration: none;
+        }
+
+        #launch-button:active {
+            transform: translateX(1px) translateY(1px);
+        }
+    </style>
+</head>
+<body>
+    <canvas id="fireworksCanvas"></canvas>
+    <div class="container">
+        <div class="center">
+            <button id="launch-button" onclick="onLaunch();">LAUNCH!</button>
+        </div>
+    </div>
+    <script src="murica.js"></script>
+</body>
+</html>
